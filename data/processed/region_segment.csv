@@ -1,0 +1,33 @@
+Region,Customer Segment,Sales
+Atlantic,Consumer,604792.39
+Atlantic,Corporate,627993.28
+Atlantic,Home Office,407947.28
+Atlantic,Small Business,373515.25
+Northwest Territories,Consumer,67732.85
+Northwest Territories,Corporate,377493.94
+Northwest Territories,Home Office,194007.04
+Northwest Territories,Small Business,161613.5
+Nunavut,Consumer,27259.04
+Nunavut,Corporate,60978.02
+Nunavut,Home Office,22941.42
+Nunavut,Small Business,5198.01
+Ontario,Consumer,481860.28
+Ontario,Corporate,1112087.19
+Ontario,Home Office,941935.65
+Ontario,Small Business,527329.36
+Prarie,Consumer,504555.4
+Prarie,Corporate,1291736.79
+Prarie,Home Office,588326.94
+Prarie,Small Business,452685.46
+Quebec,Consumer,335253.56
+Quebec,Corporate,463201.7
+Quebec,Home Office,412341.64
+Quebec,Small Business,299398.19
+West,Consumer,837832.28
+West,Corporate,1224662.12
+West,Home Office,739079.01
+West,Small Business,795975.86
+Yukon,Consumer,204325.28
+Yukon,Corporate,340751.83
+Yukon,Home Office,258184.9
+Yukon,Small Business,172605.35

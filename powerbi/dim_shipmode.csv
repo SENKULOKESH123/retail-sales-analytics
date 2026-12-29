@@ -1,0 +1,16 @@
+ShipModeKey,ShipMode,OrderPriority
+1,Delivery Truck,Critical
+2,Delivery Truck,High
+3,Delivery Truck,Low
+4,Delivery Truck,Medium
+5,Delivery Truck,Not Specified
+6,Express Air,Critical
+7,Express Air,High
+8,Express Air,Low
+9,Express Air,Medium
+10,Express Air,Not Specified
+11,Regular Air,Critical
+12,Regular Air,High
+13,Regular Air,Low
+14,Regular Air,Medium
+15,Regular Air,Not Specified

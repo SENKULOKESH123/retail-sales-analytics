@@ -1,0 +1,145 @@
+month,category,revenue
+2009-01,Furniture,208507.63
+2009-01,Office Supplies,111159.58
+2009-01,Technology,196635.75
+2009-02,Furniture,142695.54
+2009-02,Office Supplies,49510.54
+2009-02,Technology,140274.55
+2009-03,Furniture,112785.2
+2009-03,Office Supplies,71887.65
+2009-03,Technology,226955.88
+2009-04,Furniture,147759.29
+2009-04,Office Supplies,116496.85
+2009-04,Technology,129020.34
+2009-05,Furniture,101816.04
+2009-05,Office Supplies,70888.57
+2009-05,Technology,57440.93
+2009-06,Furniture,103203.26
+2009-06,Office Supplies,102669.49
+2009-06,Technology,57583.31
+2009-07,Furniture,97151.52
+2009-07,Office Supplies,94971.51
+2009-07,Technology,188380.94
+2009-08,Furniture,133102.43
+2009-08,Office Supplies,58315.19
+2009-08,Technology,138337.09
+2009-09,Furniture,107915.31
+2009-09,Office Supplies,111796.45
+2009-09,Technology,105580.55
+2009-10,Furniture,87698.22
+2009-10,Office Supplies,133019.75
+2009-10,Technology,140837.3
+2009-11,Furniture,87846.22
+2009-11,Office Supplies,59160.17
+2009-11,Technology,101927.04
+2009-12,Furniture,142191.06
+2009-12,Office Supplies,54766.5
+2009-12,Technology,218851.79
+2010-01,Furniture,114994.26
+2010-01,Office Supplies,84172.84
+2010-01,Technology,137359.58
+2010-02,Furniture,92663.49
+2010-02,Office Supplies,85387.34
+2010-02,Technology,93529.68
+2010-03,Furniture,113217.0
+2010-03,Office Supplies,49953.34
+2010-03,Technology,54637.67
+2010-04,Furniture,124360.71
+2010-04,Office Supplies,60579.85
+2010-04,Technology,82028.03
+2010-05,Furniture,85241.63
+2010-05,Office Supplies,60864.01
+2010-05,Technology,137428.65
+2010-06,Furniture,78331.78
+2010-06,Office Supplies,80968.51
+2010-06,Technology,133780.38
+2010-07,Furniture,82387.14
+2010-07,Office Supplies,63567.27
+2010-07,Technology,83931.09
+2010-08,Furniture,87412.95
+2010-08,Office Supplies,63507.9
+2010-08,Technology,57016.16
+2010-09,Furniture,149737.0
+2010-09,Office Supplies,71193.3
+2010-09,Technology,197412.98
+2010-10,Furniture,93554.49
+2010-10,Office Supplies,100457.35
+2010-10,Technology,171240.14
+2010-11,Furniture,92786.42
+2010-11,Office Supplies,72609.46
+2010-11,Technology,125274.46
+2010-12,Furniture,137978.24
+2010-12,Office Supplies,106612.39
+2010-12,Technology,123503.33
+2011-01,Furniture,99856.41
+2011-01,Office Supplies,53332.25
+2011-01,Technology,98278.57
+2011-02,Furniture,103529.87
+2011-02,Office Supplies,84286.08
+2011-02,Technology,112074.19
+2011-03,Furniture,103641.41
+2011-03,Office Supplies,69744.79
+2011-03,Technology,122649.67
+2011-04,Furniture,112731.56
+2011-04,Office Supplies,58255.5
+2011-04,Technology,117226.34
+2011-05,Furniture,117321.8
+2011-05,Office Supplies,47291.81
+2011-05,Technology,98014.88
+2011-06,Furniture,43782.25
+2011-06,Office Supplies,78083.51
+2011-06,Technology,75875.08
+2011-07,Furniture,51937.06
+2011-07,Office Supplies,60025.31
+2011-07,Technology,175942.82
+2011-08,Furniture,144097.84
+2011-08,Office Supplies,66292.47
+2011-08,Technology,64188.17
+2011-09,Furniture,94851.12
+2011-09,Office Supplies,65087.16
+2011-09,Technology,116111.52
+2011-10,Furniture,107802.18
+2011-10,Office Supplies,74590.87
+2011-10,Technology,123267.4
+2011-11,Furniture,147015.93
+2011-11,Office Supplies,68753.87
+2011-11,Technology,151999.69
+2011-12,Furniture,143093.66
+2011-12,Office Supplies,74605.41
+2011-12,Technology,111178.25
+2012-01,Furniture,128188.76
+2012-01,Office Supplies,94400.16
+2012-01,Technology,118037.58
+2012-02,Furniture,122364.58
+2012-02,Office Supplies,41862.96
+2012-02,Technology,111904.96
+2012-03,Furniture,86745.24
+2012-03,Office Supplies,105018.14
+2012-03,Technology,156444.95
+2012-04,Furniture,59880.74
+2012-04,Office Supplies,87775.13
+2012-04,Technology,120369.1
+2012-05,Furniture,110568.92
+2012-05,Office Supplies,86456.44
+2012-05,Technology,187562.71
+2012-06,Furniture,74994.95
+2012-06,Office Supplies,112316.46
+2012-06,Technology,89269.53
+2012-07,Furniture,73427.49
+2012-07,Office Supplies,84377.86
+2012-07,Technology,85004.35
+2012-08,Furniture,95211.08
+2012-08,Office Supplies,67444.74
+2012-08,Technology,140089.31
+2012-09,Furniture,118333.17
+2012-09,Office Supplies,65375.82
+2012-09,Technology,134562.58
+2012-10,Furniture,108964.24
+2012-10,Office Supplies,109849.2
+2012-10,Technology,132433.3
+2012-11,Furniture,61812.93
+2012-11,Office Supplies,79774.77
+2012-11,Technology,114432.4
+2012-12,Furniture,143100.54
+2012-12,Office Supplies,83245.58
+2012-12,Technology,128363.22

@@ -1,0 +1,60 @@
+{
+  "source": "Superstore Sales public dataset (2009-2012)",
+  "raw_rows": 8399,
+  "clean_rows": 8399,
+  "rows_removed": 0,
+  "exact_duplicate_rows": 0,
+  "duplicate_row_ids": 0,
+  "missing_margins_imputed": 63,
+  "invalid_dates": 0,
+  "negative_quantities": 0,
+  "date_range": [
+    "2009-01-01",
+    "2012-12-30"
+  ],
+  "total_revenue": 14915600.82,
+  "total_profit": 1521767.98,
+  "overall_margin_pct": 10.2,
+  "total_orders": 5496,
+  "total_lines": 8399,
+  "total_customers": 795,
+  "avg_order_value": 2713.9,
+  "avg_discount_pct": 4.97,
+  "loss_line_share_pct": 50.77,
+  "loss_lines": 4264,
+  "avg_ship_days": 2.03,
+  "top_category": {
+    "name": "Technology",
+    "revenue": 5984248.18,
+    "share_pct": 40.12
+  },
+  "lowest_margin_category": {
+    "name": "Furniture",
+    "margin_pct": 2.27,
+    "share_pct": 34.72,
+    "profit": 117433.03
+  },
+  "discount_zero": {
+    "lines": 756,
+    "margin_pct": 12.6,
+    "loss_line_share_pct": 46.3
+  },
+  "discount_6_10": {
+    "lines": 3732,
+    "margin_pct": 7.8,
+    "loss_line_share_pct": 54.21
+  },
+  "delivery_truck": {
+    "shipments": 1146,
+    "avg_cost": 45.35,
+    "avg_days": 2.04,
+    "total_cost": 51971.94
+  },
+  "regular_air": {
+    "shipments": 6270,
+    "avg_cost": 7.66,
+    "avg_days": 2.04
+  },
+  "top20_customer_revenue_share_pct": 46.47,
+  "top20_customer_count": 159
+}

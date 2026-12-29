@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large Power BI binaries — commit the screenshot instead
+*.pbix
+*.pbix.backup
+
+# Local
+.env
