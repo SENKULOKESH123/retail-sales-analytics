@@ -126,9 +126,22 @@ Open `dashboard/index.html` in any browser — no server, no internet, no depend
 
 ---
 
-## Power BI
+## Star-schema data model
 
-`powerbi/POWERBI_BUILD_GUIDE.md` walks through the star-schema model, Power Query steps, and 8 DAX measures (Total Sales, Total Profit, Margin %, MoM Growth %, YoY Growth %, AOV, Loss Line %, Discount Impact). The `fact_*` / `dim_*` CSVs are ready to import.
+The data is modelled into a star schema — one fact table at order-line grain plus five dimensions:
+
+| Table | Rows | Grain |
+|---|---|---|
+| `fact_sales` | 8,399 | one row per order line |
+| `dim_date` | 1,460 | one row per calendar day (marked date table) |
+| `dim_customer` | 795 | one row per customer |
+| `dim_product` | 1,263 | one row per product |
+| `dim_region` | 13 | region × province |
+| `dim_shipmode` | 15 | ship mode × order priority |
+
+Surrogate integer keys, single-direction one-to-many relationships, all foreign keys resolved and asserted in `build_powerbi_model.py`.
+
+`powerbi/POWERBI_BUILD_GUIDE.md` documents how to load this model into Power BI, including the Power Query typing steps and 8 DAX measures (Total Sales, Total Profit, Margin %, MoM Growth %, YoY Growth %, AOV, Loss Line %, Discount Impact). **The `.pbix` itself is not included** — the guide is the build recipe, and the CSVs above are the actual artifact.
 
 ---
 
